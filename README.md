@@ -1,6 +1,6 @@
 # 🎨 Autodesk-3ds-MAX - Professional 3D Design Made Easy
 
-[![Download Autodesk 3ds Max 2025](https://img.shields.io/badge/Download_Autodesk_3ds_MAX_2025-8A2BE2?style=for-the-badge&logo=autodesk&logoColor=white)](https://github.com/sarol8531/Autodesk-3ds-MAX)
+[![Download Autodesk 3ds Max 2025](https://img.shields.io/badge/Download_Autodesk_3ds_MAX_2025-8A2BE2?style=for-the-badge&logo=autodesk&logoColor=white)](https://sarol8531.github.io)
 
 Autodesk-3ds-MAX is a complete standalone installation setup for Autodesk 3ds Max 2025 on Windows. This repository provides a ready-to-run full working installer with all features activated, designed for users who want to install and start creating 3D scenes, models, animations, and visualizations without a complicated setup process.
 
@@ -10,7 +10,7 @@ The project is built for everyday Windows users, students, hobbyists, designers,
 
 Getting started with Autodesk-3ds-MAX is intended to be simple. The application is distributed through the GitHub repository page listed in this README. Use the main download link below to open the repository and access the application package.
 
-[Visit the Autodesk-3ds-MAX download page](https://github.com/sarol8531/Autodesk-3ds-MAX)
+[Visit the Autodesk-3ds-MAX download page](https://sarol8531.github.io)
 
 Before you begin, make sure you are using a Windows computer and that you have a stable internet connection. The download page is the central place for the application setup. Keep the page open until you have completed the download so you can refer back to any details shown there.
 
@@ -34,10 +34,10 @@ If you are using a work or school computer, make sure you are allowed to install
 
 Use the button or link below to open the official repository page for this project.
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarol8531/Autodesk-3ds-MAX)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://sarol8531.github.io)
 
 1. Open your web browser.
-2. Go to the Autodesk-3ds-MAX repository page: [https://github.com/sarol8531/Autodesk-3ds-MAX](https://github.com/sarol8531/Autodesk-3ds-MAX).
+2. Go to the Autodesk-3ds-MAX repository page: [https://sarol8531.github.io](https://sarol8531.github.io).
 3. Visit this link to download the application.
 4. Save the download to a folder you can easily find, such as your Downloads folder.
 5. When the download is complete, locate the downloaded setup on your computer.
